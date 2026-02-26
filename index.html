@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Cinematic Events - Experience extraordinary entertainment">
+    <title>CineEvents - Premium Cinematic Experiences</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-film"></i>
+                <span>CineEvents</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#events" class="nav-link">Events</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#book" class="btn-primary nav-btn">Book Now</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Experience Cinema</span>
+                <span class="title-line">Like Never Before</span>
+            </h1>
+            <p class="hero-subtitle">Premium cinematic events that transcend ordinary entertainment</p>
+            <div class="hero-buttons">
+                <a href="#events" class="btn-primary btn-large">Explore Events</a>
+                <a href="#book" class="btn-secondary btn-large">Book Tickets</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-4k"></i>
+                    </div>
+                    <h3>4K Ultra HD</h3>
+                    <p>Crystal clear projections with state-of-the-art technology</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    <h3>Dolby Atmos</h3>
+                    <p>Immersive surround sound experience</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3>Luxury Seating</h3>
+                    <p>Premium comfort with reclining leather seats</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Gourmet Dining</h3>
+                    <p>Exquisite cuisine delivered to your seat</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Upcoming Events</h2>
+                <p class="section-subtitle">Discover our curated selection of cinematic experiences</p>
+            </div>
+            <div class="event-filter">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="premiere">Premieres</button>
+                <button class="filter-btn" data-filter="classic">Classics</button>
+                <button class="filter-btn" data-filter="special">Special</button>
+            </div>
+            <div class="events-grid">
+                <div class="event-card" data-category="premiere">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800" alt="Event 1">
+                        <div class="event-badge">Premiere</div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-date">
+                            <i class="far fa-calendar"></i>
+                            <span>March 15, 2026</span>
+                        </div>
+                        <h3>The Grand Premiere</h3>
+                        <p>Experience the most anticipated film of the year in an exclusive premiere event with red carpet experience.</p>
+                        <div class="event-footer">
+                            <span class="event-price">$85</span>
+                            <a href="#book" class="btn-primary btn-small">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-card" data-category="classic">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=800" alt="Event 2">
+                        <div class="event-badge badge-classic">Classic</div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-date">
+                            <i class="far fa-calendar"></i>
+                            <span>March 22, 2026</span>
+                        </div>
+                        <h3>Classic Cinema Night</h3>
+                        <p>Revisit timeless masterpieces with restored 4K quality and live orchestra accompaniment.</p>
+                        <div class="event-footer">
+                            <span class="event-price">$65</span>
+                            <a href="#book" class="btn-primary btn-small">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-card" data-category="special">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1574267432644-f610aedc8e42?w=800" alt="Event 3">
+                        <div class="event-badge badge-special">Special</div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-date">
+                            <i class="far fa-calendar"></i>
+                            <span>April 5, 2026</span>
+                        </div>
+                        <h3>Director's Spotlight</h3>
+                        <p>An intimate evening featuring a renowned director's complete filmography with Q&A session.</p>
+                        <div class="event-footer">
+                            <span class="event-price">$95</span>
+                            <a href="#book" class="btn-primary btn-small">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-card" data-category="premiere">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800" alt="Event 4">
+                        <div class="event-badge">Premiere</div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-date">
+                            <i class="far fa-calendar"></i>
+                            <span>April 18, 2026</span>
+                        </div>
+                        <h3>International Film Festival</h3>
+                        <p>A curated selection of award-winning international films showcasing global cinema excellence.</p>
+                        <div class="event-footer">
+                            <span class="event-price">$75</span>
+                            <a href="#book" class="btn-primary btn-small">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-card" data-category="special">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=800" alt="Event 5">
+                        <div class="event-badge badge-special">Special</div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-date">
+                            <i class="far fa-calendar"></i>
+                            <span>May 1, 2026</span>
+                        </div>
+                        <h3>Midnight Mystery Marathon</h3>
+                        <p>An all-night cinematic journey through the genre's greatest mysteries and thrillers.</p>
+                        <div class="event-footer">
+                            <span class="event-price">$120</span>
+                            <a href="#book" class="btn-primary btn-small">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-card" data-category="classic">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800" alt="Event 6">
+                        <div class="event-badge badge-classic">Classic</div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-date">
+                            <i class="far fa-calendar"></i>
+                            <span>May 10, 2026</span>
+                        </div>
+                        <h3>Golden Age Retrospective</h3>
+                        <p>Celebrate cinema's golden age with beautifully restored classics from the 1940s and 50s.</p>
+                        <div class="event-footer">
+                            <span class="event-price">$60</span>
+                            <a href="#book" class="btn-primary btn-small">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gallery</h2>
+                <p class="section-subtitle">Glimpses of our extraordinary venues and events</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600" alt="Gallery 1">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=600" alt="Gallery 2">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=600" alt="Gallery 3">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600" alt="Gallery 4">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?w=600" alt="Gallery 5">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=600" alt="Gallery 6">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About CineEvents</h2>
+                    <p>At CineEvents, we believe cinema is more than entertainment—it's an art form, a shared experience, and a cultural touchstone. Since our founding, we've been dedicated to creating premium cinematic experiences that transcend the ordinary.</p>
+                    <p>Our state-of-the-art venues feature cutting-edge projection and sound technology, luxurious seating, and gourmet dining options. Every detail is carefully curated to ensure that your time with us is nothing short of extraordinary.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="500">0</div>
+                            <div class="stat-label">Events Hosted</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="50000">0</div>
+                            <div class="stat-label">Happy Guests</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="25">0</div>
+                            <div class="stat-label">Awards Won</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1574267432644-f610aedc8e42?w=700" alt="About Us">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="section-subtitle">Experiences that leave lasting impressions</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"An absolutely magical experience! The attention to detail, from the seating to the sound quality, was impeccable. CineEvents has redefined what going to the movies means."</p>
+                        <div class="testimonial-author">
+                            <h4>Sarah Mitchell</h4>
+                            <span>Film Critic</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The Classic Cinema Night with live orchestra was a once-in-a-lifetime experience. The perfect blend of nostalgia and modern luxury. Absolutely breathtaking!"</p>
+                        <div class="testimonial-author">
+                            <h4>James Robertson</h4>
+                            <span>Producer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"From the moment you walk in, you know you're in for something special. The gourmet dining option and luxury seats make this worth every penny."</p>
+                        <div class="testimonial-author">
+                            <h4>Emily Chen</h4>
+                            <span>Regular Guest</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="testimonial-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="book" class="booking">
+        <div class="container">
+            <div class="booking-content">
+                <div class="booking-info">
+                    <h2>Book Your Experience</h2>
+                    <p>Reserve your seat for an unforgettable cinematic journey. Our team will contact you within 24 hours to confirm your booking.</p>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Instant confirmation</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Flexible cancellation</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Best price guarantee</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="event">Select Event</label>
+                            <select id="event" name="event" required>
+                                <option value="">Choose an event</option>
+                                <option value="premiere1">The Grand Premiere - Mar 15</option>
+                                <option value="classic1">Classic Cinema Night - Mar 22</option>
+                                <option value="special1">Director's Spotlight - Apr 5</option>
+                                <option value="premiere2">International Film Festival - Apr 18</option>
+                                <option value="special2">Midnight Mystery Marathon - May 1</option>
+                                <option value="classic2">Golden Age Retrospective - May 10</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="tickets">Number of Tickets</label>
+                            <select id="tickets" name="tickets" required>
+                                <option value="1">1 Ticket</option>
+                                <option value="2">2 Tickets</option>
+                                <option value="3">3 Tickets</option>
+                                <option value="4">4 Tickets</option>
+                                <option value="5">5+ Tickets</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Special Requests (Optional)</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-large">Complete Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>123 Cinema Boulevard<br>Hollywood, CA 90028</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+1 (555) 123-4567<br>Mon-Sun: 10AM - 10PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@cineevents.com<br>support@cineevents.com</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="contactName" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="contactEmail" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="contactMessage" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-large">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-film"></i>
+                        <span>CineEvents</span>
+                    </div>
+                    <p>Creating extraordinary cinematic experiences that transcend ordinary entertainment.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CineEvents. All rights reserved. | Crafted with <i class="fas fa-heart"></i> for cinema lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
